@@ -11,7 +11,7 @@ layout: default
 
 ## The Program
 
-In a new initiative aimed at improving the quantity and quality of online writing about FreeCAD, the FreeCAD Project Association is happy to announce that honoraria are now available for article writers on the [FreeCAD blog](https://blog.freecad.org).
+In a new initiative aimed at improving the quantity and quality of online writing about FreeCAD, the FreeCAD Project Association is happy to announce that honoraria are now available for article writers on the [FreeCAD blog](https://www.freecad.org/news/).
 
 - The FPA will allocate $5000/yr to pay for original blog content.
 - Content will be selected by the blog editor.
