@@ -25,8 +25,8 @@ The FreeCAD project association (FPA) is offering travel grants to help develope
 * Open: FreeCAD North America meetup 2026 - to be announced
 * Closed: FOSDEM and FreeCAD day 2026 - 30 jan to 01 feb 2026 - USD 600 grants, up to max USD 6000
 * Closed: FOSDEM and FreeCAD day 2025 - 28 jan to 02 feb 2025 - USD 600 grants, up to max USD 6000
-* Closed: [FOSDEM and FreeCAD day 2024](https://blog.freecad.org/2023/10/31/fosdem-freecad-day-and-hackathon-2024/) - 30 jan to 05 feb 2024 - USD 600 grants, up to max USD 6000
-* Closed: [Vancouver hackathon 2023](https://blog.freecad.org/2023/05/24/freecad-hackathon-11-13-august-2023/) - 11 to 15 aug 2023 - USD 500 grants, up to max USD 5000
+* Closed: [FOSDEM and FreeCAD day 2024](https://www.freecad.org/news/fosdem-freecad-day-and-hackathon-2024/) - 30 jan to 05 feb 2024 - USD 600 grants, up to max USD 6000
+* Closed: [Vancouver hackathon 2023](https://www.freecad.org/news/freecad-hackathon-11-13-august-2023/) - 11 to 15 aug 2023 - USD 500 grants, up to max USD 5000
 * Closed: [FOSDEM and FreeCAD day 2023](https://github.com/FreeCAD/FPA/issues/22) - 02 to 04 feb 2023. USD 500 grants, up to max USD 5000
 
 ### Potential Events
