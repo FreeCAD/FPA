@@ -134,7 +134,13 @@ For ecosystem projects, we expect you to align with maintainers of those project
 
 ## Termination of a grant
 
-The FPA reserves the right to terminate a grant in the following cases:
+* Grants will be automatically terminated one year after their approval.
+* Grantees may make a one-time request for up to one additional year to complete their project: such a request must be made before the cancellation date.
+* After two years, no renewal is possible, and grantees should re-submit a new request if they wish to receive funding for the project.
+
+Any work that has been completed prior to cancellation is eligible for pro-rated payout, but such payout is not automatic and must be requested from the FPA.
+
+In addition,the FPA reserves the right to terminate a grant in the following cases:
 
 * The grant acceptee failed to complete the next stage of work entirely.
 * The grant acceptee abruptly stopped the work without warning, **or failed to undertake any activity or to contact FPA for 90 (ninety) consecutive days from the date of their last activity or communication (in which case the budget allocated for the proposal will be automatically cancelled).**
