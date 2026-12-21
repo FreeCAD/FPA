@@ -15,7 +15,7 @@ There are a number of official FreeCAD social media accounts, including a Twitte
 
 ## Blog
 
-The official FreeCAD blog, FreeCAD News, is located at https://blog.freecad.org. Its current Editor-in-chief is Chris Hennes (chennes). It is hosted as a managed Wordpress site, and access to it is granted via wordpress.com accounts. Articles are published once per week, on Wednesdays at 9am CET. Articles may be submitted by any interested parties by sending them to the Editor for consideration.
+The official FreeCAD blog, FreeCAD News, is located at https://www.freecad.org/news/. Its current Editor-in-chief is Chris Hennes (chennes). Posts are written in the website's CMS and stored in the [FreeCAD/Website](https://github.com/FreeCAD/Website) repository; bloggers listed in its `.github/bloggers.yml` publish their own posts (see [Publishing news](https://www.freecad.org/dev/web/publish/)). Articles are published once per week, on Wednesdays at 9am CET. Articles may be submitted by any interested parties by sending them to the Editor for consideration.
 
 ## Twitter
 

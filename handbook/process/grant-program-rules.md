@@ -28,7 +28,7 @@ The FreeCAD grant program has multiple stakeholders with different roles:
 2. A contributor comes up with a project idea, looks into existing code, consults with other developers / module maintainers, comes up with a grant application (see below). The grant application is then submitted to the grant committee for review using a GitHub issue in a dedicated GitHub repository.
 3. The grant committee reviews each application and provides public feedback on technical aspects of the proposal within one week after the submission deadline.
 4. The FPA general assembly votes on each proposal within one week after the grant committee’s review deadline.
-5. Within three days after the voting has been done, The FPA updates the program page listing each confirmed grant, its scope, ETA, developers, and overall expected cost. Then the FPA publishes a blog post at blog.freecad.org, that lists approved projects.
+5. Within three days after the voting has been done, The FPA updates the program page listing each confirmed grant, its scope, ETA, developers, and overall expected cost. Then the FPA publishes a blog post at https://www.freecad.org/news/, that lists approved projects.
 6. The contributor starts writing code, submits PRs, sends progress reports on completion of each stage, and receives the compensation for each stage.
 7. The FPA publishes the annual recap of the program.
 
