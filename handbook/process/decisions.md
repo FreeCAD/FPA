@@ -73,6 +73,11 @@ A list of decisions taken by vote of the association members and passed by conse
 | Grant 4800 USD to Bradley Mclean for Toponaming merge work                                                                                                                                     | 2024.01.22    | [link](https://forum.freecad.org/viewtopic.php?t=84483)                                                                                                                       |
 | Grant 3400€ (~3694 USD) to Vincenzo Calligaro for Toponaming merge work                                                                                                                        | 2024.01.22    | [link](https://forum.freecad.org/viewtopic.php?t=84484)                                                                                                                       |
 | Grant 3750 USD from UX funding to Joe Sardo for Cornell UX course                                                                                                                              | 2024.01.25    | [link](https://forum.freecad.org/viewtopic.php?t=84543)                                                                                                                       |
+| 500 USD/month grant for Bug Triage | 25 Jan 2024 | [link](https://forum.freecad.org/t/75980) |
+| 4000 USD grant to marioalexis84 for FEM | 11 Feb 2024 | [link](https://forum.freecad.org/t/76308) |
+| Approve 2050 USD for three developers to operate a FreeCAD booth at FOSSASIA 2024 | 07 Mar 2024 | [link](https://forum.freecad.org/t/77081) |
+| Approve the 2023 report and 2024 budget | 12 Mar 2024 | [link](https://forum.freecad.org/t/76868) |
+| Travel funding of 600 USD, up to 1000 USD, to Kurt Kremitzki for 2024 Open Hardware Summit | 27 Mar 2024 | [link](https://forum.freecad.org/t/76964) |
 | FPADF Grant 5000 USD to Bradley Maclean | 28 Mar 2024 | [link](https://forum.freecad.org/viewtopic.php?t=86286) |
 | Renew sliptonic's mandate as FPA administrator | 04 Apr 2024 | [link](https://forum.freecad.org/viewtopic.php?t=85917) |
 | FPA Grant: Manual update proposal (2500 USD) | 19 Apr 2024 | [link](https://forum.freecad.org/viewtopic.php?t=84597) |
@@ -151,14 +156,40 @@ A list of decisions taken by vote of the association members and passed by conse
 | Add obelisk79 to the Admin Board | 02 Sep 2025 | [link](https://forum.freecad.org/viewtopic.php?t=99132) |
 | Create Addon Ecosystem Technical Lead position | 15 Sep 2025 | [link](https://forum.freecad.org/viewtopic.php?t=99284) |
 | Create a Maintainer Honorarium Program | 24 Sep 2025 | [link](https://forum.freecad.org/viewtopic.php?t=100019) |
+| Q3 2025 Developer Grants | 30 Sep 2025 | [link](https://forum.freecad.org/t/90220) |
 | Updated text for sponsorship policy | 11 Oct 2025 | [link](https://forum.freecad.org/viewtopic.php?t=100407) |
 | Fund the creation of a version 1.1 release video | 30 Oct 2025 | [link](https://forum.freecad.org/viewtopic.php?t=100765) |
 | Create the financial officer position | 05 Nov 2025 | [link](https://forum.freecad.org/viewtopic.php?t=100609) |
 | Hire Reqrefusion as the FPA financial officer | 05 Nov 2025 | [link](https://forum.freecad.org/viewtopic.php?t=100607) |
 | Increase admin team discretionary spending limit to 500 euros | 06 Nov 2025 | [link](https://forum.freecad.org/viewtopic.php?t=100972) |
 | Add Billy Huddleston (Connor) to the General Assembly | 17 Dec 2025 | [link](https://forum.freecad.org/viewtopic.php?t=101872) |
+| Q4 2025 Grants | 24 Dec 2025 | [link](https://forum.freecad.org/t/91635) |
 | Re-elect Yorik van Havre to the FPA Board of Directors as Chairperson | 09 Jan 2026 | [link](https://forum.freecad.org/viewtopic.php?t=101332) |
 | Organize FreeCAD Day/FOSDEM 2026 | 14 Jan 2026 | [link](https://forum.freecad.org/viewtopic.php?t=100022) |
 | Raise Max to 1500/month | 06 Feb 2026 | [link](https://forum.freecad.org/viewtopic.php?t=102387) |
 | Re-authorize the bug bounty program | 05 Mar 2026 | [link](https://forum.freecad.org/viewtopic.php?t=103508) |
+| Set a 40,000 EUR grant program budget and a limit of one proposal per developer per quarter for 2026 | 18 Mar 2026 | [link](https://forum.freecad.org/t/92339) |
+| Subscribe to a managed Mastodon instance for 19 USD/month | 18 Mar 2026 | [link](https://forum.freecad.org/t/93050) |
+| Renew Pieter Hijma's OCCT Liaison position at 1000 EUR/month | 18 Mar 2026 | [link](https://forum.freecad.org/t/93319) |
+| Allocate 2000 EUR for attending the 2026 Open Hardware Summit | 26 Mar 2026 | [link](https://forum.freecad.org/t/93867) |
+| Allocate 850 EUR for the modeling competition prizes | 01 Apr 2026 | [link](https://forum.freecad.org/t/93850) |
+| Q1 2026 Grant Proposals | 03 Apr 2026 | [link](https://forum.freecad.org/t/93977) |
+| Change the bug fix rewards program language to "Bounty eligible" | 17 Apr 2026 | [link](https://forum.freecad.org/t/94598) |
+| Approve the 2025 report and 2026 budget | 18 Apr 2026 | [link](https://forum.freecad.org/t/94031) |
+| Add 5000 EUR to the bug fix rewards program | 29 Jun 2026 | [link](https://forum.freecad.org/t/95851) |
+| Q2 2026 Grant Proposals | 01 Jul 2026 | [link](https://forum.freecad.org/t/95450) |
+| 700 EUR travel grant to Chris Rogers for the Open Hardware Summit | 06 Jul 2026 | [link](https://forum.freecad.org/t/95842) |
+| Renew Alex Prokoudine's blog editor contract for one year at 550 EUR/month | 23 Jul 2026 | [link](https://forum.freecad.org/t/95361) |
+| Approve up to 4000 EUR for 2026 NA Meet Up expenses | 30 Jul 2026 | [link](https://forum.freecad.org/t/96330) |
+| Allocate 1500 EUR for the 26.3 release video | 07 Sep 2026 | [link](https://forum.freecad.org/t/97066) |
+| Pay 750 EUR to Alain Benbassat for CiviCRM setup and data import | 16 Sep 2026 | [link](https://forum.freecad.org/t/96995) |
+| Allocate 1000 EUR for a 26.3.x release manager | 18 Sep 2026 | [link](https://forum.freecad.org/t/97221) |
+| 375 GBP travel grant to concretedog for OSHCamp UK 2026 | 23 Sep 2026 | [link](https://forum.freecad.org/t/96219) |
+| Q3 2026 Grant Proposals | 01 Oct 2026 | [link](https://forum.freecad.org/t/97047) |
+| Renew Frank (mnesarco)'s Addon Ecosystem Technical Lead contract at 500 EUR/month | 30 Oct 2026 | [link](https://forum.freecad.org/t/97613) |
+| Sponsor VectorSpace's 2026-2027 Robot competition entry for 500 USD | 17 Nov 2026 | [link](https://forum.freecad.org/t/98058) |
+| Codify grant termination rules | 19 Nov 2026 | [link](https://forum.freecad.org/t/98086) |
+| Allocate 8500 EUR for FOSDEM/FreeCAD day 2027 | 21 Nov 2026 | [link](https://forum.freecad.org/t/97839) |
+| Q4 2026 Grant Proposals | 21 Dec 2026 | [link](https://forum.freecad.org/t/98057) |
+| Define contract renewal rules | 22 Dec 2026 | [link](https://forum.freecad.org/t/97614) |
 
